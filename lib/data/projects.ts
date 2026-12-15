@@ -204,12 +204,13 @@ export const projects: Project[] = [
     "reviewedAt": "2026-10-19"
   },
   {
-    "id": "stay-with-me-deep-sea",
-    "title": "Stay With Me: Deep Sea",
-    "description": "An unreleased narrative horror game combining a message thread, timed story rules, recovered camera views, and a persistent archive.",
+    "id": "stay-with-me-ocean-floor",
+    "title": "Stay With Me: Ocean Floor",
+    "previewUrl": "https://staywithme.snowl.uk/",
+    "description": "Mara is trapped 412 metres below the surface. In this unreleased horror game, you reply to her messages in real time and search camera feeds to help her find a way out.",
     "longDescription": "An unreleased narrative horror game built with React Native and Expo. This case study follows its title screen, opening conversation with Mara, and recovered-camera archive in the local web build, alongside the story engine and platform adapters.",
     "image": "/images/projects/deep-sea-case-study/title.webp",
-    "imageAlt": "Title screen of the unreleased Stay With Me game, retaining the captured build subtitle Ocean Floor",
+    "imageAlt": "Stay With Me: Ocean Floor title screen showing the Halcyon habitat underwater",
     "imagePosition": "center 78%",
     "gallery": [
       {
@@ -238,7 +239,7 @@ export const projects: Project[] = [
     "leadMetric": "Unreleased game · Story engine, recovered material, and mobile integrations",
     "summary": {
       "problem": "A message-based horror story needs coherent progression across its conversation and recovered material.",
-      "decision": "Separate typed story rules from platform effects, with an archive tied to revealed history.",
+      "decision": "I kept the conversation on screen and put recovered images in an archive so players can revisit clues without scrolling back through messages.",
       "delivered": "An unreleased narrative game. The browser captures show its opening sequence and first recovered camera frame."
     },
     "role": "Narrative interface design and implementation across story rules, the archive, and mobile integrations.",

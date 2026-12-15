@@ -41,7 +41,7 @@ for (const url of urls) {
     const slug = route.pathname.split('/').at(-1)
     assert.equal(new URL(meta('og:image')).pathname, `/social/${slug}.png`)
     assert.equal(meta('og:type'), 'article')
-    if (['kanaboards', 'stay-with-me-deep-sea'].includes(slug)) {
+    if (['kanaboards', 'stay-with-me-ocean-floor'].includes(slug)) {
       assert.match(meta('description'), /unreleased/i)
       assert.match(meta('og:image:alt'), /unreleased/i)
     }

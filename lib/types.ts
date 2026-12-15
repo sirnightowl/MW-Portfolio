@@ -20,6 +20,7 @@ export interface Project {
   technologies: string[]
   category: string
   liveUrl?: string
+  previewUrl?: string
   githubUrl?: string
   featured: boolean
   year: number

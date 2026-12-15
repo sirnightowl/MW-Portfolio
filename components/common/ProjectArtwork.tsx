@@ -7,7 +7,7 @@ const themes: Record<string, string> = {
   horrorometer: 'horrorometer',
   'lush-svg': 'lush',
   kanaboards: 'kanaboards',
-  'stay-with-me-deep-sea': 'deepsea',
+  'stay-with-me-ocean-floor': 'deepsea',
 }
 
 const details: Record<string, { src: string; label: string }> = {

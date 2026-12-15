@@ -23,7 +23,7 @@ This keeps those elements from being independently reassembled on every route. T
 
 ProjectCard handles the image, status, year, title, and description of a project. The homepage, Work page, and related-project sections consume the same project data rather than carrying separate versions of the release status.
 
-The correction marking Kanaboards and Stay With Me: Deep Sea as unreleased demonstrates the value of that arrangement: the shared cards take their labels from the corrected records. Broader claims in page introductions and articles still needed separate editorial changes. Shared data does not automatically fix prose elsewhere.
+The correction marking Kanaboards and Stay With Me: Ocean Floor as unreleased demonstrates the value of that arrangement: the shared cards take their labels from the corrected records. Broader claims in page introductions and articles still needed separate editorial changes. Shared data does not automatically fix prose elsewhere.
 
 ## Tokens need usage checks
 

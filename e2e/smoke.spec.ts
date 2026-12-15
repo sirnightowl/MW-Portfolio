@@ -32,7 +32,7 @@ test('SENDadvisor case study provides navigable, captioned interface evidence', 
   }
   await contents.getByRole('link', { name: 'Data review', exact: true }).click()
   await expect(page.getByRole('list', { name: 'Candidate review and diff preparation' })).toBeVisible()
-  for (const slug of ['kanaboards', 'stay-with-me-deep-sea']) {
+  for (const slug of ['kanaboards', 'stay-with-me-ocean-floor']) {
     await page.goto(`/projects/${slug}`)
     await expect(page.getByRole('link', { name: /Visit live product/ })).toHaveCount(0)
     await expect(page.getByText('In the unreleased build', { exact: true })).toBeVisible()
@@ -80,11 +80,11 @@ test('Kanaboards case study labels real local screenshots as unreleased sample d
   await expect(page.getByRole('list', { name: 'Kanaboards implementation boundaries' })).toBeVisible()
 })
 
-test('Deep Sea case study uses real web screenshots and keeps the game unreleased', async ({ page, request }) => {
-  await page.goto('/projects/stay-with-me-deep-sea')
+test('Ocean Floor case study uses real web screenshots and keeps the game unreleased', async ({ page, request }) => {
+  await page.goto('/projects/stay-with-me-ocean-floor')
   await expect(page.getByText('Unreleased game / Browser capture', { exact: true })).toBeVisible()
   await expect(page.getByRole('link', { name: /Visit live product|View the live page/ })).toHaveCount(0)
-  await expect(page.getByText(/The captured build still uses the subtitle Ocean Floor/)).toBeVisible()
+  await expect(page.getByRole('link', { name: 'Try the interactive preview' })).toHaveAttribute('href', 'https://staywithme.snowl.uk/')
   const contents = page.getByRole('navigation', { name: 'Case study sections' })
   await contents.getByRole('link', { name: 'Conversation', exact: true }).click()
   await expect(page).toHaveURL(/#conversation$/)
@@ -100,14 +100,14 @@ test('Deep Sea case study uses real web screenshots and keeps the game unrelease
   await expect(page.getByText('Real local web capture of the unreleased game. Select the image to view it larger.', { exact: true })).toHaveCount(3)
   await expect(page.getByRole('link', { name: /View larger screenshot:/ })).toHaveCount(3)
   await contents.getByRole('link', { name: 'Implementation', exact: true }).click()
-  await expect(page.getByRole('list', { name: 'Deep Sea implementation boundaries' })).toBeVisible()
+  await expect(page.getByRole('list', { name: 'Ocean Floor implementation boundaries' })).toBeVisible()
 })
 
 test('the former Diver link redirects to the renamed game with its new artwork', async ({ page }) => {
   await page.goto('/projects/the-diver')
-  await expect(page).toHaveURL('/projects/stay-with-me-deep-sea')
-  await expect(page.locator('main h1')).toHaveText('Stay With Me: Deep Sea')
-  const artwork = page.getByRole('img', { name: 'Title screen of the unreleased Stay With Me game, retaining the captured build subtitle Ocean Floor' })
+  await expect(page).toHaveURL('/projects/stay-with-me-ocean-floor')
+  await expect(page.locator('main h1')).toHaveText('Stay With Me: Ocean Floor')
+  const artwork = page.getByRole('img', { name: 'Stay With Me: Ocean Floor title screen showing the Halcyon habitat underwater' })
   await expect(artwork).toBeVisible()
   await expect.poll(() => artwork.evaluate((image) => (image as HTMLImageElement).naturalWidth)).toBeGreaterThan(0)
 })
@@ -217,7 +217,7 @@ test('tablet navigation opens, navigates, and releases its scroll lock on deskto
 for (const width of [320, 768]) {
   test(`page layouts fit a ${width}px viewport`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 })
-    for (const route of ['/', '/work', '/about', '/cv', '/blog', '/uses', '/contact', '/projects/sendadvisor', '/projects/horrorometer', '/projects/lush-svg', '/projects/kanaboards', '/projects/stay-with-me-deep-sea', '/blog/accessible-by-default', '/missing-page']) {
+    for (const route of ['/', '/work', '/about', '/cv', '/blog', '/uses', '/contact', '/projects/sendadvisor', '/projects/horrorometer', '/projects/lush-svg', '/projects/kanaboards', '/projects/stay-with-me-ocean-floor', '/blog/accessible-by-default', '/missing-page']) {
       await page.goto(route)
       await expect(page.locator('main h1')).toBeVisible()
       const fits = await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)

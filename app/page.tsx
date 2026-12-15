@@ -18,7 +18,8 @@ export const metadata = pageMetadata({
 })
 
 export default function Home() {
-  const [featuredProject, ...supportingProjects] = projects.filter((project) => project.isLive)
+  const selected = projects.filter((project) => project.isLive || project.previewUrl)
+  const preview = selected.find((project) => project.previewUrl)
   const latestArticles = articles.filter((article) => article.published).sort((a, b) => b.date.localeCompare(a.date)).slice(0, 3)
 
   return (
@@ -45,14 +46,15 @@ export default function Home() {
       <section id="work" className={`container-custom ${styles.work}`} aria-labelledby="work-title">
         <div className={styles.sectionHeader}>
           <div><p className="eyebrow">Independent products</p><h2 id="work-title" className="display-title mt-3 text-3xl md:text-4xl">Selected work</h2></div>
-          <span className={styles.sectionNote}>Design &amp; development / 01–03</span>
+          <span className={styles.sectionNote}>Design &amp; development / 01–{String(selected.length).padStart(2, '0')}</span>
         </div>
         <div className="project-grid">
-          <ProjectCard project={featuredProject} heading="h3" featured preload />
-          {supportingProjects.map((project) => <ProjectCard key={project.id} project={project} heading="h3" />)}
+          {selected.map((project, index) => (
+            <ProjectCard key={project.id} project={project} heading="h3" featured={index === 0 || !!project.previewUrl} preload={index === 0} />
+          ))}
         </div>
         <div className={styles.workFooter}>
-          <p>More in progress: a planning workspace and a narrative horror game.</p>
+          {preview?.previewUrl && <a href={preview.previewUrl} className={styles.textLink}>Try the {preview.title} preview <ArrowUpRight aria-hidden="true" size={16} /></a>}
           <Link href="/work" className={styles.textLink}>View all {projects.length} projects <ArrowUpRight aria-hidden="true" size={16} /></Link>
         </div>
       </section>

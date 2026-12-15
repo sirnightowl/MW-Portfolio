@@ -29,7 +29,7 @@ export async function GET(_request: Request, { params }: { params: Promise<{ ima
         </div>
         {/* The preview uses existing project imagery; it does not fabricate product UI. */}
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={source} alt="" width={564} height={364} style={{ objectFit: project.id === 'stay-with-me-deep-sea' ? 'cover' : 'contain', objectPosition: project.imagePosition ?? 'center', background: '#151020', borderRadius: 14, border: '1px solid #635475' }} />
+        <img src={source} alt="" width={564} height={364} style={{ objectFit: project.id === 'stay-with-me-ocean-floor' ? 'cover' : 'contain', objectPosition: project.imagePosition ?? 'center', background: '#151020', borderRadius: 14, border: '1px solid #635475' }} />
       </div>
       <div style={{ display: 'flex', borderTop: '1px solid #44384f', paddingTop: 22, fontSize: 24 }}>Martin Whitaker · Design &amp; development</div>
     </div>,

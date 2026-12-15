@@ -74,6 +74,9 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           {project.isLive && project.liveUrl && (
             <Button href={project.liveUrl} target="_blank" rel="noopener noreferrer" size="lg" className="hero-button">Visit live product <ArrowUpRight aria-hidden="true" className="ml-4 h-4 w-4" /></Button>
           )}
+          {!project.isLive && project.previewUrl && (
+            <Button href={project.previewUrl} target="_blank" rel="noopener noreferrer" size="lg" className="hero-button">Try the interactive preview <ArrowUpRight aria-hidden="true" className="ml-4 h-4 w-4" /></Button>
+          )}
         </PageIntro>
 
         <div className="container-custom">
@@ -102,7 +105,7 @@ export default async function ProjectPage({ params }: ProjectPageProps) {
           <LushSvgCaseStudy project={project} />
         ) : project.id === 'kanaboards' ? (
           <KanaboardsCaseStudy project={project} />
-        ) : project.id === 'stay-with-me-deep-sea' ? (
+        ) : project.id === 'stay-with-me-ocean-floor' ? (
           <DeepSeaCaseStudy project={project} />
         ) : (
           <>

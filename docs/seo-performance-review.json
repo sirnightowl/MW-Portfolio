@@ -81,10 +81,10 @@
       "buildInputSha256": "38bd0c3cebc16ae688a1e88d38d5a5f36492c08b35d70d27e32bbe65239ab5a3"
     },
     {
-      "id": "stay-with-me-deep-sea",
+      "id": "stay-with-me-ocean-floor",
       "source": "public/images/projects/stay-with-me-deep-sea.png",
-      "buildInput": "assets/social/stay-with-me-deep-sea.png",
-      "output": "/social/stay-with-me-deep-sea.png",
+      "buildInput": "assets/social/stay-with-me-ocean-floor.png",
+      "output": "/social/stay-with-me-ocean-floor.png",
       "derivation": "Existing asset converted to PNG for ImageResponse. At most 1200px per dimension; source aspect ratio preserved. Preview contains title, owner, review edition and existing release status. Screenshots are contained; game artwork uses the existing crop position.",
       "buildInputSha256": "5b4826cdb3c373a208a54025d22d3275976f9a09d5ba59dd8c19fdb506c62cae"
     }

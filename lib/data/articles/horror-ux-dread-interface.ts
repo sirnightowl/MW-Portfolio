@@ -3,13 +3,13 @@ import type { Article } from './types'
 export const article: Article = {
   id: "horror-ux-dread-interface",
   title: "Designing dread: interface choices in an unreleased horror game",
-  excerpt: "Story timing, recovered camera views, and a separate archive in Stay With Me: Deep Sea are design mechanisms—not evidence of player reactions.",
+  excerpt: "Story timing, recovered camera views, and a separate archive in Stay With Me: Ocean Floor are design mechanisms—not evidence of player reactions.",
   date: "2026-10-19",
   displayDate: "19 October 2026",
   readTime: "2 min read",
   category: "Game Design",
   published: true,
-  body: `Stay With Me: Deep Sea is an unreleased narrative horror game. Its current implementation uses messages, timed progression, station tools, and recovered material to present the story. Those are concrete design mechanisms; the emotional result still needs evaluation with players.
+  body: `Stay With Me: Ocean Floor is an unreleased narrative horror game. Its current implementation uses messages, timed progression, station tools, and recovered material to present the story. Those are concrete design mechanisms; the emotional result still needs evaluation with players.
 
 ## Timing is represented in the engine
 

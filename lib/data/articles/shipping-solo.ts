@@ -3,13 +3,13 @@ import type { Article } from './types'
 export const article: Article = {
   id: "shipping-solo",
   title: "Shipping solo: boundaries across four projects",
-  excerpt: "Different deployment, data, and execution boundaries in SENDadvisor, Horrorometer, Kanaboards, and Stay With Me: Deep Sea.",
+  excerpt: "Different deployment, data, and execution boundaries in SENDadvisor, Horrorometer, Kanaboards, and Stay With Me: Ocean Floor.",
   date: "2026-10-19",
   displayDate: "19 October 2026",
   readTime: "2 min read",
   category: "Product",
   published: true,
-  body: `The projects in this portfolio have different boundaries because they do different kinds of work. SENDadvisor and Horrorometer are live products. Kanaboards and Stay With Me: Deep Sea are unreleased projects in development. Treating all four as completed launches would hide the most useful distinctions.
+  body: `The projects in this portfolio have different boundaries because they do different kinds of work. SENDadvisor and Horrorometer are live products. Kanaboards and Stay With Me: Ocean Floor are unreleased projects in development. Treating all four as completed launches would hide the most useful distinctions.
 
 ## Separate the public surface from the work behind it
 

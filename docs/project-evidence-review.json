@@ -3,7 +3,7 @@
   "policy": "Verifiable project work only. Implementation descriptions and observed public interfaces do not establish research findings, adoption, measured impact, operational routines, exhaustive testing, or sole authorship.",
   "scope": "All five project pages, shared project cards and metadata; related homepage counts.",
   "dates": "The displayed year is the reviewed case-study edition, not a claim about the project start or public launch. Structured data uses dateModified, not an unverified publication date.",
-  "limitations": "Sibling repositories were inspected read-only; their full test suites were not run. Release status follows the owner’s confirmation. Screenshots document current public interfaces, not historical designs or research sessions. Horrorometer visual-case-study notes distinguish the signed-out live UI from the inspected local source; no authentication was completed and no review was submitted. Kanaboards captures document an unreleased local development interface with bundled sample data, not a public product or authenticated cloud workflow. Stay With Me: Deep Sea captures use the existing local web export and cover only the title, first replies and first camera recovery. Build labels are preserved; no native-device behaviour, full playthrough or player response was verified.",
+  "limitations": "Sibling repositories were inspected read-only; their full test suites were not run. Release status follows the owner’s confirmation. Screenshots document current public interfaces, not historical designs or research sessions. Horrorometer visual-case-study notes distinguish the signed-out live UI from the inspected local source; no authentication was completed and no review was submitted. Kanaboards captures document an unreleased local development interface with bundled sample data, not a public product or authenticated cloud workflow. Stay With Me: Ocean Floor captures use the existing local web export and cover only the title, first replies and first camera recovery. Build labels are preserved; no native-device behaviour, full playthrough or player response was verified.",
   "projects": [
     {
       "id": "sendadvisor",
@@ -220,7 +220,12 @@
       "visualCaseStudy": "Real browser captures of the existing localhost-only development fallback and bundled sample workspace. Opened a sample card, switched to Hierarchy and expanded Unassigned; no card edits, comments, agent runs or remote workspace mutations. Sample names, comments, dates, counts and the green board indicator do not demonstrate research, adoption, delivery metrics, remote sync or completed agent execution. Start in editor copies a prompt; the separate daemon invokes runners. Product remains unreleased per owner confirmation."
     },
     {
-      "id": "stay-with-me-deep-sea",
+      "id": "stay-with-me-ocean-floor",
+      "publicPreview": {
+        "url": "https://staywithme.snowl.uk/",
+        "checkedAt": "2026-12-15",
+        "scope": "The microsite describes Mara at 412 metres, camera feeds and a short interactive preview of her first transmission. The full game remains unreleased. The previous Deep Sea URL redirects to the Ocean Floor case study."
+      },
       "previousDisplayedYear": 2026,
       "removedOrCorrected": [
         "Unverified completion, ending-quality and exhaustive testing claims",
@@ -308,7 +313,7 @@
           "sha256": "8cd072428fa694c513a67c199587f4657a45b8c2ddbc571e67fc59bd1ca1eaf4"
         }
       ],
-      "visualCaseStudy": "Captured the existing 18 October 2026 local web export on 19 October. Used New Game, waited for the opening replies, selected c2 (Take a breath), waited for m-cam-galley to be revealed, then opened Tools > Camera Feed. No saved-state injection, skipped progression, generated UI or screenshot retouching. This short browser session is not a complete playthrough, native notification test or player research. Captures retain the build subtitle Ocean Floor; portfolio title remains Stay With Me: Deep Sea per owner confirmation. The story and camera imagery are fiction, not real messages or underwater footage.",
+      "visualCaseStudy": "Captured the existing 18 October 2026 local web export on 19 October. Used New Game, waited for the opening replies, selected c2 (Take a breath), waited for m-cam-galley to be revealed, then opened Tools > Camera Feed. No saved-state injection, skipped progression, generated UI or screenshot retouching. This short browser session is not a complete playthrough, native notification test or player research. The owner confirmed the Ocean Floor title on 15 December 2026. The story and camera imagery are fiction, not real messages or underwater footage.",
       "capturedBuild": [
         {
           "path": "Echoes/outputs/review-2026-10-18/web/index.html",
@@ -451,7 +456,7 @@
       "sourceUrl": "http://127.0.0.1:8099/",
       "capturedAt": "2026-10-19",
       "capture": "Full 1280 × 720 desktop viewport of the existing local web export. Saved as WebP with no cropping or retouching. Fresh local session before New Game; Continue disabled.",
-      "note": "Unreleased game. Authored fiction and project artwork; not research evidence or real underwater footage. Actual Ocean Floor subtitle retained; portfolio title is Stay With Me: Deep Sea. Browser capture does not verify native notifications or full story completion.",
+      "note": "Unreleased game. Authored fiction and project artwork; not research evidence or real underwater footage. The title matches the Ocean Floor build. Browser capture does not verify native notifications or full story completion.",
       "sha256": "ca2872248e5e31e620037cc039ad30f3aefc090acda8fd17fde3c1082a16dc67"
     },
     {
@@ -459,7 +464,7 @@
       "sourceUrl": "http://127.0.0.1:8099/thread",
       "capturedAt": "2026-10-19",
       "capture": "Full 1280 × 720 desktop viewport of the existing local web export. Saved as WebP with no cropping or retouching. Opening reply set before choosing c2.",
-      "note": "Unreleased game. Authored fiction and project artwork; not research evidence or real underwater footage. Actual Ocean Floor subtitle retained; portfolio title is Stay With Me: Deep Sea. Browser capture does not verify native notifications or full story completion.",
+      "note": "Unreleased game. Authored fiction and project artwork; not research evidence or real underwater footage. The title matches the Ocean Floor build. Browser capture does not verify native notifications or full story completion.",
       "sha256": "79f74604568ab21d882ec3ab3dff23e6093c64ef27b3cb92a0ebf67feefd06bf"
     },
     {
@@ -467,7 +472,7 @@
       "sourceUrl": "http://127.0.0.1:8099/tools/camera",
       "capturedAt": "2026-10-19",
       "capture": "Full 1280 × 720 desktop viewport of the existing local web export. Saved as WebP with no cropping or retouching. First galley frame reached through normal progression after c2; opened using Tools > Camera Feed.",
-      "note": "Unreleased game. Authored fiction and project artwork; not research evidence or real underwater footage. Actual Ocean Floor subtitle retained; portfolio title is Stay With Me: Deep Sea. Browser capture does not verify native notifications or full story completion.",
+      "note": "Unreleased game. Authored fiction and project artwork; not research evidence or real underwater footage. The title matches the Ocean Floor build. Browser capture does not verify native notifications or full story completion.",
       "sha256": "7441d705c681edaa21f4385211eedf7b160b6766ada517f9886090c205f8e3ab"
     },
     {

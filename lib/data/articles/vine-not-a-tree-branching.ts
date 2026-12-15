@@ -2,14 +2,14 @@ import type { Article } from './types'
 
 export const article: Article = {
   id: "vine-not-a-tree-branching",
-  title: "A vine, not a tree: story rules in Stay With Me: Deep Sea",
+  title: "A vine, not a tree: story rules in Stay With Me: Ocean Floor",
   excerpt: "Typed story content, conditional messages, and engine effects shape an unreleased narrative game.",
   date: "2026-10-19",
   displayDate: "19 October 2026",
   readTime: "2 min read",
   category: "Game Design",
   published: true,
-  body: `Stay With Me: Deep Sea is an unreleased narrative game in development. The source separates story content, engine state, and mobile behaviour. That separation makes the branching rules inspectable independently of the native interface.
+  body: `Stay With Me: Ocean Floor is an unreleased narrative game in development. The source separates story content, engine state, and mobile behaviour. That separation makes the branching rules inspectable independently of the native interface.
 
 ## Put variation in the story data
 

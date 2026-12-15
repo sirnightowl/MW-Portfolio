@@ -3,7 +3,7 @@
   "scope": "All published blog posts",
   "policy": "Verifiable project work only, as requested by the owner. Source code supports implementation descriptions, not unrecorded personal experiences, user research, adoption, measured impact, or recurring operational practice.",
   "dates": "Corrected editions use the review date. Earlier displayed dates are recorded below rather than retained as unverified historical publication claims.",
-  "limitations": "Other project repositories were inspected read-only. Their test files are evidence of test cases, not a claim that their full suites were executed during this review. Product release status follows the owner’s confirmation: Kanaboards and Stay With Me: Deep Sea are unreleased.",
+  "limitations": "Other project repositories were inspected read-only. Their test files are evidence of test cases, not a claim that their full suites were executed during this review. Product release status follows the owner’s confirmation: Kanaboards and Stay With Me: Ocean Floor are unreleased.",
   "posts": [
     {
       "id": "accessible-by-default",
@@ -149,7 +149,7 @@
     {
       "id": "vine-not-a-tree-branching",
       "previousTitle": "A vine, not a tree: how Stay With Me: Deep Sea stays shippable",
-      "title": "A vine, not a tree: story rules in Stay With Me: Deep Sea",
+      "title": "A vine, not a tree: story rules in Stay With Me: Ocean Floor",
       "previousDisplayedDate": "2026-02-21",
       "editionDate": "2026-10-19",
       "evidence": [

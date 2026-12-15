@@ -21,7 +21,11 @@ const nextConfig: NextConfig = {
   poweredByHeader: false,
   ...(isStaticExport ? { output: 'export', images: { unoptimized: true } } : {}),
   redirects: isStaticExport ? undefined : async () => {
-    return [{ source: '/projects/the-diver', destination: '/projects/stay-with-me-deep-sea', permanent: true }]
+    return [
+      { source: '/projects/the-diver', destination: '/projects/stay-with-me-ocean-floor', permanent: true },
+      { source: '/projects/stay-with-me-deep-sea', destination: '/projects/stay-with-me-ocean-floor', permanent: true },
+      { source: '/social/stay-with-me-deep-sea.png', destination: '/social/stay-with-me-ocean-floor.png', permanent: true },
+    ]
   },
   headers: isStaticExport ? undefined : async () => {
     return [

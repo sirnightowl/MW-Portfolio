@@ -11,7 +11,7 @@ const capture = {
 const screens: CaseStudyScreenContent[] = [
   {
     ...capture, id: 'title-screen', number: '01', title: 'Enter through the incident record.',
-    intro: 'The title screen places the Halcyon habitat behind a local incident menu. The captured build still uses the subtitle Ocean Floor; this portfolio uses the owner-confirmed title Stay With Me: Deep Sea.',
+    intro: 'The title screen places the Halcyon habitat behind a local incident menu. Starting a new game opens the message thread with Mara.',
     image: '/images/projects/deep-sea-case-study/title.webp',
     alt: 'Unreleased game title screen showing Halcyon underwater, Stay With Me: Ocean Floor, a disabled Continue button, New Game and a web-build version label.',
     label: 'Title / Local incident record',
@@ -78,7 +78,7 @@ export default function DeepSeaCaseStudy({ project }: { project: Project }) {
         <p className="eyebrow">In the unreleased build</p>
         <h2 id="implementation-title" className={styles.title}>Keep story rules separate from device effects.</h2>
         <p className={styles.body}>The engine, authored content, interface and platform adapters have distinct responsibilities. The source makes those boundaries inspectable without treating a working screen as proof of every story path or device behaviour.</p>
-        <ol role="list" className={styles.pipeline} aria-label="Deep Sea implementation boundaries">
+        <ol role="list" className={styles.pipeline} aria-label="Ocean Floor implementation boundaries">
           {boundaries.map(([title, text], index) => (
             <li key={title}><span aria-hidden="true" className={styles.stageNumber}>0{index + 1}</span><h3>{title}</h3><p>{text}</p></li>
           ))}

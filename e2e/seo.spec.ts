@@ -61,10 +61,14 @@ test('crawler endpoints and removed routes have correct HTTP behaviour', async (
   expect(await robots.text()).toContain(`Sitemap: ${SITE_URL}/sitemap.xml`)
   const sitemap = await request.get('/sitemap.xml')
   expect(sitemap.status()).toBe(200)
-  expect(await sitemap.text()).not.toContain('/projects/the-diver')
-  const legacy = await request.get('/projects/the-diver', { maxRedirects: 0 })
-  expect(legacy.status()).toBe(308)
-  expect(legacy.headers().location).toContain('/projects/stay-with-me-deep-sea')
+  const xml = await sitemap.text()
+  expect(xml).toContain('/projects/stay-with-me-ocean-floor')
+  for (const path of ['/projects/the-diver', '/projects/stay-with-me-deep-sea']) {
+    expect(xml).not.toContain(path)
+    const legacy = await request.get(path, { maxRedirects: 0 })
+    expect(legacy.status()).toBe(308)
+    expect(legacy.headers().location).toContain('/projects/stay-with-me-ocean-floor')
+  }
   const missing = await request.get('/missing-seo-review-page')
   expect(missing.status()).toBe(404)
   expect(await missing.text()).toContain('noindex')
